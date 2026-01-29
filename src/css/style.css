@@ -1,0 +1,126 @@
+html {
+    font-family: fa;
+}
+
+.container {
+    margin: 0 auto;
+}
+
+.form {
+    background-color: var(--bg-card);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding: 1.5rem;
+    gap: .5rem;
+    border-radius: 1rem;
+}
+
+.form .form-title {
+    font-size: 2rem;
+    font-weight: bold;
+    color: var(--text-title);
+    margin: 1rem 7rem;
+    text-shadow: 2px 3px 20px #b3b3b379;
+}
+
+.form label {
+    color: var(--text-main);
+}
+
+.form label,
+.form input:not([type="checkbox"]) {
+    display: block;
+    margin-bottom: .7rem;
+    font-family: fa-z;
+}
+
+.form input {
+    font-family: fa-z;
+    padding: .6rem 1rem;
+    border-radius: 4px;
+    color: var(--text-main) !important;
+    background-color: var(--input-bg);
+    border: .5px solid rgba(0, 0, 0, .2);
+    box-shadow: 5px 10px 20px var(--shadow);
+}
+
+.form input:focus {
+    border-radius: 5px;
+    border: 1px solid var(--border) !important;
+    outline: none;
+    box-shadow: 5px 10px 25px var(--shadow);
+    background-color: transparent;
+}
+
+.form input::placeholder {
+    font-family: fa-z;
+    color: var(--text-main) !important;
+}
+
+.form input.form-control {
+    width: 100%;
+}
+
+.form .btn {
+    outline: none !important;
+    margin-top: 2rem;
+    font-family: inherit;
+    padding: .7rem 1rem;
+}
+
+.checkbox {
+    position: relative;
+    display: flex;
+    justify-content: flex-start;
+    align-items: flex-start;
+}
+
+.checkbox input {
+    display: none;
+}
+
+.checkbox .checkmark {
+    height: 1.4rem;
+    width: 1.4rem;
+    background-color: #eee;
+    position: absolute;
+    right: 0;
+    top: 0;
+    border-radius: 4px;
+}
+
+.checkbox span {
+    font-family: fa-z;
+    position: absolute;
+    right: 2rem;
+}
+
+.checkbox:hover .checkmark {
+    background-color: #ccc;
+}
+
+.checkbox input:checked~.checkmark {
+    background-color: #2196f3;
+}
+
+.checkbox input:checked~.checkmark::after {
+    display: block;
+}
+
+.checkmark::after {
+    content: "";
+    position: absolute;
+    width: 6px;
+    height: 12px;
+    top: 4px;
+    right: 8px;
+    border: solid #fff 1px;
+    border-width: 0 3px 3px 0;
+    transform: rotate(45deg);
+    display: none;
+}
+
+.error {
+    background-color: var(--error) !important;
+}

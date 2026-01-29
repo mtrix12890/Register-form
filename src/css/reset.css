@@ -1,0 +1,93 @@
+@font-face {
+    font-family: "en";
+    src: url("../fonts/en/Bold.woff2");
+    src: url("../fonts/en/Bold.ttf");
+    src: url("../fonts/en/Bold.otf");
+}
+
+@font-face {
+    font-family: "fa";
+    src: url("../fonts/fa/Lalezar.woff");
+    src: url("../fonts/fa/Lalezar.ttf");
+    src: url("../fonts/fa/Lalezar.otf");
+}
+
+@font-face {
+    font-family: "fa-z";
+    src: url("../fonts/fa/Vazir-Bold.woff2");
+    src: url("../fonts/fa/Vazir-Bold.woff");
+    src: url("../fonts/fa/Vazir-Bold.ttf");
+
+
+}
+
+@font-face {
+    font-family: "fa-k";
+    src: url("../fonts/fa/koodak.ttf");
+}
+
+@font-face {
+    font-family: "fa-a";
+    src: url("../fonts/fa/aviny.ttf");
+}
+
+html {
+    font-size: 100%;
+}
+
+*,
+*::after,
+*::before {
+    margin: 0;
+    padding: 0;
+    border-spacing: 0;
+    box-sizing: border-box;
+    text-decoration: none;
+    list-style: none;
+    font-family: bold;
+    border: none;
+    outline: none;
+}
+
+:not(i) {
+    font-family: fa;
+}
+
+body {
+    background-color: var(--bg-main);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    height: 100vh;
+    width: 100%;
+}
+
+:root {
+    --bg-main: #2C3E50;
+    --bg-card: #34495E;
+    --accent: #E67E22;
+    --accent-hover: #D35400;
+    --border: #95A5A6;
+    --icon: #F39C12;
+    --text-main: #ECF0F1;
+    --text-title: #1ABC9C;
+    --input-bg: #46627f;
+    --shadow: rgba(44, 62, 80, 0.3);
+    --btn-disabled: #7F8C8D;
+    --error: #ff5b50;
+    --btn-secses: #e95d4e;
+    --btn-danger: #16a085;
+}
+
+.form .btn-secses {
+    background-color: var(--btn-secses);
+    color: #fff;
+    border: 2px solid #b84c40 !important;
+}
+
+.form .btn-danger {
+    background-color: var(--btn-danger);
+    color: #fff;
+    border: 1.5px solid #147562 !important;
+
+}

@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="./src/css/reset.css">
+    <link rel="stylesheet" href="./src/css/style.css">
+    <link rel="icon" href="./src/img/images.png">
+    <title>forms</title>
+</head>
+
+<body>
+    <div class="container">
+        <form class="form" action="#">
+            <h1 class="form-title">فرم ثبت نام</h1>
+            <label for="name">نام :</label>
+            <input type="text" placeholder="لطفا نام خود را وارد کنید :" name="name" id="name" class="form-control"
+                required>
+
+            <label for="email">ایمیل :</label>
+            <input type="email" placeholder="لطفا ایمیل خود را وارد کنید :" name="email" id="email" class="form-control"
+                required>
+
+            <label for="password">پسورد :</label>
+            <input type="password" placeholder="لطفا پسورد خود را وارد کنید :" name="password" id="password"
+                class="form-control">
+
+            <label for="password-confirm">تکرار پسورد :</label>
+            <input type="password-confirm" placeholder="لطفا پسورد خود را تکرار کنید :" name="password-confirm"
+                id="password-confirm" class="form-control" required>
+
+            <label for="rules" class="checkbox">
+                <input type="checkbox" name="rules" id="rules">
+                <span class="checkmark"></span>
+                <span class="span">قوانین را قبول دارم</span>
+
+            </label>
+
+            <input type="button" value="ثبت نام" class="btn btn-danger" id="btn">
+            <input type="button" value="ثبت نام" class="btn btn-secses" id="btn">
+        </form>
+    </div>
+
+
+    <script src="./src/js/app.js"></script>
+</body>
+
+</html>
